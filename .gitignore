@@ -1,0 +1,7 @@
+out/
+*.o
+*.o.cmd
+*.ko
+vmlinux
+System.map
+.config
